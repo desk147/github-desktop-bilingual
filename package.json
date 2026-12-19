@@ -1,0 +1,20 @@
+{
+  "name": "github-desktop-bilingual",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Generate a bilingual English / Chinese GitHub Desktop 3.5.12 interface by patching local main.js and renderer.js.",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/desk147/github-desktop-bilingual.git"
+  },
+  "homepage": "https://github.com/desk147/github-desktop-bilingual#readme",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node scripts/build-bilingual.js",
+    "apply": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/apply.ps1",
+    "restore": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/restore.ps1"
+  }
+}

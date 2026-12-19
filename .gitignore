@@ -1,0 +1,11 @@
+# generated bilingual app files (not distributed in this repo)
+build/
+build-test/
+
+# local dependencies / logs
+node_modules/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

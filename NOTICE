@@ -1,0 +1,14 @@
+GitHub Desktop Bilingual UI Patch
+Copyright (c) 2026 desk147
+
+This project contains translation rule data derived from GitHubDesktop2Chinese:
+  https://github.com/cngege/GitHubDesktop2Chinese
+  Copyright (c) GitHubDesktop2Chinese contributors
+  Licensed under the Apache License, Version 2.0.
+  Source revision used for the bundled mapping: 6071426f3ec505ccd50b4667a16c8563cc0fa0bf (2026-12-18).
+
+GitHub Desktop is a product of GitHub, Inc. This project is not affiliated with,
+sponsored, or endorsed by GitHub.
+
+The tool modifies files in the user's own local GitHub Desktop installation. It
+does not redistribute the GitHub Desktop application.
